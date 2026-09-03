@@ -46,3 +46,12 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
+
+# ClassChat server (Node) and local artefacts
+server/node_modules/
+server/data/
+server/dist/
+server/.env
+*.db
+*.db-*
+screenshots/
